@@ -2,10 +2,10 @@
 """Provide an asynchronous generator of random numbers."""
 import asyncio
 import random
-from typing import AsyncGenerator
+from typing import Generator
 
 
-async def async_generator() -> AsyncGenerator[float, None]:
+async def async_generator() -> Generator[float, None, None]:
     """Yield ten random numbers after waiting one second for each."""
     for _ in range(10):
         await asyncio.sleep(1)
